@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>隐私政策 / Privacy Policy · JapaneseLearner（日语精读）</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: #FAF9F6; color: #1D1D1F; margin: 0; padding: 32px 20px 64px; line-height: 1.75; }
+main { max-width: 720px; margin: 0 auto; background: #FFFFFF; border: 1px solid #ECEAE4; border-radius: 18px; padding: 32px 28px; }
+h1 { font-size: 1.6rem; margin-top: 0; color: #C2510C; }
+h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #F0EDE6; padding-bottom: 6px; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+a { color: #D96B16; }
+code { background: #F5F3EE; padding: 2px 6px; border-radius: 6px; }
+hr { border: none; border-top: 1px solid #ECEAE4; margin: 2.5rem 0; }
+nav { max-width: 720px; margin: 0 auto 16px; font-size: 0.9rem; }
+nav a { margin-right: 16px; text-decoration: none; }
+.notice { padding: 10px 12px; border-radius: 10px; background: rgba(212,86,42,0.09); font-size: 14px; }
+@media (prefers-color-scheme: dark) {
+body { background: #151517; color: #ECECEE; }
+main { background: #1E1E22; border-color: #3A3A40; }
+h1 { color: #FB923C; }
+h2 { border-bottom-color: #3A3A40; }
+a { color: #FF9A4D; }
+code { background: #2A2A2F; }
+hr { border-top-color: #3A3A40; }
+}
+</style>
+</head>
+<body>
+<nav><a href="index.html">JapaneseLearner</a><a href="privacy.html">隐私政策 / Privacy</a><a href="terms.html">使用条款 / Terms</a></nav>
+<main>
+<h1>JapaneseLearner（日语精读）隐私政策 / Privacy Policy</h1>
+<p>生效日期 / Effective date：2026-12-21</p>
+<p class="notice">开发者 / Developer：<strong>cd-cloud</strong><br>联系邮箱 / Contact：<strong>criteri@163.com</strong></p>
+<h2>中文说明</h2>
+<h3>1. 我们收集哪些信息</h3>
+<p>JapaneseLearner 是一款无账号、纯本地的离线日语学习应用。首版（MVP）：</p>
+<ul>
+<li><strong>不要求注册或登录</strong>，不收集姓名、手机号、邮箱、通讯录、位置、照片或联系人信息。</li>
+<li><strong>不接入第三方统计、广告或追踪 SDK</strong>，不进行跨应用追踪（<code>NSPrivacyTracking = false</code>）。</li>
+<li><strong>麦克风与语音识别（仅在你主动使用时按需申请）</strong>：只有在「阅读 → 背诵」中主动点击「开口跟读评测」时，应用才会请求麦克风与语音识别权限。朗读语音通过 Apple 系统 Speech 框架进行<strong>设备端离线语音识别</strong>（强制 <code>requiresOnDeviceRecognition = true</code>），在本机临时转为文字用于当次逐词对照评测。若设备未安装日语离线识别，应用会明确提示并引导你改用原文对照手动自评，绝不会回退到服务器识别。<strong>不保存录音文件</strong>，不把音频或转写文本上传给开发者或任何服务器；识别文本与评测结果仅保留在当前页面内存中用于显示，不写入本地持久化存储。你可以随时在 iOS「设置 → 隐私与安全性 → 麦克风 / 语音识别」撤销权限，其余课程功能不受影响。</li>
+<li><strong>不连接自建后端服务器</strong>，课程正文、词汇、语法讲解与课文音频均内置于 App 包内，断网可完整使用。</li>
+</ul>
+<h3>2. 数据保存在哪里</h3>
+<p>以下数据仅保存在你当前设备的系统 <code>UserDefaults</code> 中：</p>
+<ul>
+<li>学习进度（已读、已背、已通关课程，各题作答草稿与判分结果、错题与 1/3/7 天间隔复习计划）；</li>
+<li>情景对话练习进度（已完成轮次、已提交的练习回答与尝试次数）；</li>
+<li>生词本收藏、课程收藏、课文朗读断点位置与上次学习位置；</li>
+<li>界面偏好（「显示中文翻译与提示」开关、课文中文显示开关、首页阶段选择）与内购解锁权益缓存状态（内购权益本身由 Apple StoreKit 管理并校验）。</li>
+</ul>
+<p>跟读评测的实时转写、逐词对照得分以及「手动对照自评」勾选只用于当前页面展示，不写入上述持久化档案。你可以随时在「设置 → 重置学习进度」清除上述持久化学习数据（含对话练习进度，保留显示偏好与已购权益），或卸载 App 由 iOS 清除本机数据。卸载前请自行确认无需保留进度；本版不提供云端备份或跨设备同步。</p>
+<p>按 App Store 隐私清单口径，由于学习、对话与跟读数据都不传输给开发者或第三方、全部留在设备上，隐私清单中的收集数据类型 <code>NSPrivacyCollectedDataTypes</code> 为空（不收集可供开发者访问的数据），<code>NSPrivacyTracking = false</code>。<code>PrivacyInfo.xcprivacy</code> 仅声明两项 Required Reason API 用途：<code>UserDefaults</code>（CA92.1，读写本机学习档案）与 <code>ActiveKeyboards</code>（54BD.1，读取已启用键盘以优先唤起日语键盘）。</p>
+<h3>3. 内购与 Apple StoreKit</h3>
+<p>课程解锁采用 Apple App Store 非消耗品内购（一次买断、无自动续费）。购买、取消与恢复购买由 Apple StoreKit 2 在你的设备与 Apple 服务器之间直接完成；本 App 只读取 StoreKit 返回的已验证交易结果与商品信息，不接触你的 Apple ID 密码、完整支付卡号，也不上传交易凭证到任何自建服务器。相关处理适用 Apple 的隐私政策。</p>
+<h3>4. 第三方内容与服务</h3>
+<ul>
+<li>课文朗读使用 App 包内预生成离线音频文件播放（当前 MVP 开发构建使用 macOS 系统 Kyoko 语音合成，正式商业版本将替换为已取得商用授权的语音音频）；播放音频不会把课文文本发送到网络服务。播放音频时，应用会向 iOS 锁屏「正在播放」与控制中心提供当前课程标题、播放进度与播放状态，以便锁屏或耳机控制朗读，这些信息仅在设备系统内使用。</li>
+<li>单词、例句与对话台词发音使用 Apple 系统自带的 <code>AVSpeechSynthesizer</code>（设备端语音合成），文本不离开你的设备。</li>
+<li>跟读语音识别使用 Apple 系统 <code>Speech</code> 框架的设备端离线识别能力，不接入任何第三方语音识别服务。</li>
+</ul>
+<h3>5. 儿童隐私</h3>
+<p>本应用面向一般语言学习者，不面向 13 岁以下儿童专门收集个人信息；由于应用本身不收集个人信息，儿童在家长指导下使用不会产生账号数据上传。</p>
+<h3>6. 政策更新与联系</h3>
+<p>如未来版本新增云同步、账号或可选联网功能，我们会先更新本政策与 App 隐私清单（<code>PrivacyInfo.xcprivacy</code>）并在应用内说明。如需咨询隐私问题，请发送邮件至 <strong>criteri@163.com</strong>。</p>
+<hr>
+<h2>English Summary</h2>
+<p>JapaneseLearner is an offline, account-free Japanese reading app developed by <strong>cd-cloud</strong>. The app <strong>does not collect, transmit, or share personal data</strong>: there is no sign-up, no analytics or advertising SDK, no tracking (<code>NSPrivacyTracking = false</code>), and no app backend server.</p>
+<p><strong>Microphone and speech recognition are optional and on-demand only.</strong> They are requested solely when you tap Start in Recite → Speech Recite Evaluation. Your spoken Japanese is transcribed via <strong>on-device speech recognition</strong> using Apple's Speech framework with strict on-device mode (<code>requiresOnDeviceRecognition = true</code>) for word-by-word comparison. If offline Japanese recognition is unavailable, the app tells you and offers manual reference comparison instead — it never falls back to server-side recognition. The app does <strong>not</strong> save audio files, never uploads audio or transcripts, and keeps transcripts and scores only in memory for the current screen (never persisted). You can revoke Microphone or Speech Recognition access anytime in iOS Settings without affecting other course features.</p>
+<p>All persisted learning progress (read/recited/completed lessons, exercise drafts and checked answers, wrong-answer and 1/3/7-day spaced review schedules), <strong>dialogue practice progress</strong>, saved words and bookmarked lessons, listening resume positions, display preferences, and local entitlement state are stored <strong>only on your device</strong> in <code>UserDefaults</code>. You can clear them in <strong>Settings → Reset Learning Progress</strong> or by deleting the app. Because nothing is transmitted to the developer or third parties, <code>NSPrivacyCollectedDataTypes</code> is empty under App Store privacy-manifest rules. No cloud backup is provided in v1.0.</p>
+<p>One-time, non-consumable stage unlocks are processed entirely by <strong>Apple StoreKit 2</strong>. The app reads only StoreKit-verified transactions and product metadata on-device and never sees your Apple ID password or full payment details.</p>
+<p>Bundled story narration is played from local audio files inside the app (the MVP development build uses macOS Kyoko speech synthesis; commercial release requires properly licensed audio). Vocabulary, example, and dialogue pronunciation use Apple's on-device <code>AVSpeechSynthesizer</code>; text is not sent over the network. Speech evaluation uses Apple's Speech framework on-device capabilities and no third-party recognition service.</p>
+<p>Developer: <strong>cd-cloud</strong>. Contact for privacy questions: <strong>criteri@163.com</strong>.</p>
+</main>
+</body>
+</html>
